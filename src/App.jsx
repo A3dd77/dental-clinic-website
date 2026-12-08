@@ -52,7 +52,7 @@ function App() {
           <nav className={menuOpen ? 'nav-links open' : 'nav-links'}>
             {nav.map(([label, href]) => <a key={href} href={href} onClick={closeMenu}>{label}</a>)}
           </nav>
-          <a className="header-cta" href="#booking">احجز موعدك <ArrowLeft size={16} /></a>
+          <a className="header-cta" href="#booking">الحجز قريباً <ArrowLeft size={16} /></a>
         </div>
       </header>
 
@@ -65,7 +65,7 @@ function App() {
               <h1>ابتسامتك الجميلة<br />تبدأ من <span>هنا.</span></h1>
               <p className="hero-desc">نرحب بكم في عيادة د. عبد الرحمن لطب الأسنان في سلمان باك – بغداد، ونسعى لتقديم رعاية تهتم بصحة ابتسامتكم.</p>
               <div className="hero-actions">
-                <a href="#booking" className="btn btn-primary">احجز استشارتك <ArrowLeft size={18} /></a>
+                <a href="#booking" className="btn btn-primary">تفاصيل الحجز قريباً <ArrowLeft size={18} /></a>
                 <a href="#services" className="btn btn-light">اكتشف خدماتنا <ArrowUpLeft size={17} /></a>
               </div>
               <div className="hero-proof">
@@ -154,7 +154,7 @@ function App() {
             <div><span className="section-kicker">أسئلة شائعة</span><h2>هل لديك <span>استفسار؟</span></h2><p>إليك إجابات مختصرة عن بعض الأسئلة التي قد تدور في بالك.</p><a href="#contact" className="text-link">تواصل معنا <ArrowLeft size={17} /></a></div>
             <div className="faq-list">
               {[
-                ['كيف يمكنني حجز موعد؟', 'يمكنك التواصل معنا أو استخدام زر حجز الموعد، وسنساعدك في اختيار الوقت المناسب.'],
+                ['كيف يمكنني حجز موعد؟', 'سيتم الإعلان عن طريقة الحجز ومواعيد الاستقبال بعد إضافة وسائل التواصل الرسمية للعيادة.'],
                 ['هل يجب أن أحضر قبل الموعد؟', 'يفضل الوصول قبل الموعد ببضع دقائق لإتمام إجراءات الاستقبال براحة.'],
                 ['هل تقدمون استشارة قبل العلاج؟', 'نعم، تبدأ الرعاية بفهم احتياجك وتقييم الحالة ثم شرح الخيارات المناسبة لك.']
               ].map(([q, a], i) => <div className={faqOpen === i ? 'faq-item active' : 'faq-item'} key={q}><button onClick={() => setFaqOpen(faqOpen === i ? -1 : i)}><span>{q}</span><ChevronDown size={19} /></button>{faqOpen === i && <p>{a}</p>}</div>)}
@@ -164,8 +164,8 @@ function App() {
 
         <section className="booking-section" id="booking">
           <div className="container booking-card">
-            <div><span className="booking-kicker">خطوتك الأولى نحو ابتسامة صحية</span><h2>جاهز تعتني بابتسامتك؟</h2><p>احجز موعدك ودعنا نهتم بالباقي.</p></div>
-            <a href="#contact" className="btn btn-white">ابدأ بحجز موعدك <ArrowLeft size={18} /></a>
+            <div><span className="booking-kicker">عيادة د. عبد الرحمن – سلمان باك</span><h2>الحجز الإلكتروني قريباً</h2><p>سيتم إضافة وسيلة التواصل وتفاصيل المواعيد بعد تأكيدها من العيادة.</p></div>
+            <a href="#contact" className="btn btn-white">تفاصيل التواصل قريباً <ArrowLeft size={18} /></a>
             <div className="booking-spark">✳</div>
           </div>
         </section>
