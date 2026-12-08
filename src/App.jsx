@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import {
-  Activity, ArrowLeft, ArrowUpLeft, Award, CalendarDays, Check,
+  Activity, ArrowLeft, ArrowUpLeft, Award, CalendarDays, Check, MapPin,
   ChevronDown, Clock3, HeartHandshake, Menu, MessageCircle,
   Microscope, ShieldCheck, Smile, Sparkles, Star, Stethoscope,
   Users, X
@@ -35,16 +35,16 @@ function App() {
     <div className="site-shell" dir="rtl">
       <div className="top-strip">
         <div className="container top-strip-inner">
-          <span><Clock3 size={14} /> السبت – الخميس: 9:00 صباحاً – 8:00 مساءً</span>
-          <span className="top-note">ابتسامتك تستحق أفضل عناية</span>
+          <span><MapPin size={14} /> بغداد – المدائن – سلمان باك</span>
+          <span className="top-note">شارع مرقد الصحابي الجليل سلمان الفارسي الرئيسي</span>
         </div>
       </div>
 
       <header className="header">
         <div className="container header-inner">
-          <a className="brand" href="#home" aria-label="عيادة ابتسامة - الرئيسية">
+          <a className="brand" href="#home" aria-label="عيادة د. عبد الرحمن - الرئيسية">
             <span className="brand-mark"><Smile size={25} strokeWidth={2.2} /></span>
-            <span className="brand-copy"><strong>ابتسامة</strong><small>عيادة طب الأسنان</small></span>
+            <span className="brand-copy"><strong>عيادة د. عبد الرحمن</strong><small>عيادة طب الأسنان</small></span>
           </a>
           <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="فتح القائمة">
             {menuOpen ? <X /> : <Menu />}
@@ -61,9 +61,9 @@ function App() {
           <div className="hero-orb orb-one" /><div className="hero-orb orb-two" />
           <div className="container hero-grid">
             <div className="hero-content">
-              <div className="eyebrow"><span className="eyebrow-dot" /> رعاية متكاملة لابتسامتك</div>
+              <div className="eyebrow"><span className="eyebrow-dot" /> عيادة د. عبد الرحمن – سلمان باك</div>
               <h1>ابتسامتك الجميلة<br />تبدأ من <span>هنا.</span></h1>
-              <p className="hero-desc">نمنحك تجربة مريحة ورعاية طبية تهتم بأدق التفاصيل، لتبتسم بثقة في كل يوم.</p>
+              <p className="hero-desc">نرحب بكم في عيادة د. عبد الرحمن لطب الأسنان في سلمان باك – بغداد، ونسعى لتقديم رعاية تهتم بصحة ابتسامتكم.</p>
               <div className="hero-actions">
                 <a href="#booking" className="btn btn-primary">احجز استشارتك <ArrowLeft size={18} /></a>
                 <a href="#services" className="btn btn-light">اكتشف خدماتنا <ArrowUpLeft size={17} /></a>
@@ -80,12 +80,12 @@ function App() {
                 <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1100&q=85" alt="طبيب أسنان يقدم الرعاية داخل العيادة" />
                 <div className="image-badge"><span className="badge-icon"><ShieldCheck size={21} /></span><span><strong>رعاية تثق بها</strong><small>اهتمام في كل زيارة</small></span></div>
               </div>
-              <div className="floating-note"><span className="note-icon"><CalendarDays size={19} /></span><span><strong>موعدك على راحتك</strong><small>تجربة حجز سهلة وسريعة</small></span></div>
+              <div className="floating-note"><span className="note-icon"><CalendarDays size={19} /></span><span><strong>نستقبلكم بكل اهتمام</strong><small>في موقع العيادة بسلمان باك</small></span></div>
               <div className="decor-dots" />
             </div>
           </div>
           <div className="container hero-bottom">
-            <span>رعاية طبية بلمسة إنسانية</span><span className="line" /><span>ابتسامة صحية تدوم</span>
+            <span>عيادة د. عبد الرحمن</span><span className="line" /><span>بغداد – سلمان باك</span>
           </div>
         </section>
 
@@ -175,10 +175,10 @@ function App() {
         <div className="container footer-main">
           <div className="footer-brand"><a className="brand" href="#home"><span className="brand-mark"><Smile size={25} /></span><span className="brand-copy"><strong>ابتسامة</strong><small>عيادة طب الأسنان</small></span></a><p>رعاية أسنان متكاملة، واهتمام يجعل ابتسامتك أكثر ثقة.</p></div>
           <div className="footer-col"><h4>روابط سريعة</h4><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">عن العيادة</a><a href="#why-us">لماذا نحن</a></div>
-          <div className="footer-col"><h4>ساعات العمل</h4><p>السبت – الخميس</p><p>9:00 صباحاً – 8:00 مساءً</p><p>الجمعة: عطلة</p></div>
-          <div className="footer-col"><h4>تواصل معنا</h4><p>يسعدنا استقبال استفساراتك</p><a href="tel:+00000000000" className="contact-link"><MessageCircle size={17} /> أضف رقم العيادة</a><p className="placeholder-note">سيتم إضافة العنوان ووسائل التواصل لاحقاً</p></div>
+          <div className="footer-col"><h4>عنوان العيادة</h4><p>بغداد – المدائن – سلمان باك</p><p>شارع مرقد الصحابي الجليل سلمان الفارسي الرئيسي</p></div>
+          <div className="footer-col"><h4>الحجز والتواصل</h4><p>سيتم إضافة وسيلة التواصل والحجز لاحقاً.</p></div>
         </div>
-        <div className="container footer-bottom"><span>© {new Date().getFullYear()} عيادة ابتسامة. جميع الحقوق محفوظة.</span><span>صُمم بعناية لابتسامتك <span className="heart">♥</span></span></div>
+        <div className="container footer-bottom"><span>© {new Date().getFullYear()} عيادة د. عبد الرحمن. جميع الحقوق محفوظة.</span><span>صُمم بعناية لابتسامتك <span className="heart">♥</span></span></div>
       </footer>
     </div>
   );
