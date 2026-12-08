@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import {
   Activity, ArrowLeft, ArrowUpLeft, Award, CalendarDays, Check, MapPin,
-  ChevronDown, Clock3, HeartHandshake, Menu, MessageCircle,
+  ChevronDown, HeartHandshake, Menu,
   Microscope, ShieldCheck, Smile, Sparkles, Star, Stethoscope,
   Users, X
 } from 'lucide-react';
@@ -173,7 +173,7 @@ function App() {
 
       <footer className="footer" id="contact">
         <div className="container footer-main">
-          <div className="footer-brand"><a className="brand" href="#home"><span className="brand-mark"><Smile size={25} /></span><span className="brand-copy"><strong>ابتسامة</strong><small>عيادة طب الأسنان</small></span></a><p>رعاية أسنان متكاملة، واهتمام يجعل ابتسامتك أكثر ثقة.</p></div>
+          <div className="footer-brand"><a className="brand" href="#home"><span className="brand-mark"><Smile size={25} /></span><span className="brand-copy"><strong>عيادة د. عبد الرحمن</strong><small>عيادة طب الأسنان</small></span></a><p>رعاية أسنان متكاملة، واهتمام يجعل ابتسامتك أكثر ثقة.</p></div>
           <div className="footer-col"><h4>روابط سريعة</h4><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">عن العيادة</a><a href="#why-us">لماذا نحن</a></div>
           <div className="footer-col"><h4>عنوان العيادة</h4><p>بغداد – المدائن – سلمان باك</p><p>شارع مرقد الصحابي الجليل سلمان الفارسي الرئيسي</p></div>
           <div className="footer-col"><h4>الحجز والتواصل</h4><p>سيتم إضافة وسيلة التواصل والحجز لاحقاً.</p></div>
